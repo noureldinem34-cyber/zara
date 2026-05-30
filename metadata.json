@@ -1,0 +1,6 @@
+{
+  "name": "Luxury Fashion E-Commerce",
+  "description": "A premium, high-converting fashion e-commerce experience.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
